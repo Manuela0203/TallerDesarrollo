@@ -11,6 +11,9 @@ public class Biblioteca {
         this.clientes = new ArrayList<>();
     }
 
+    public Inventario getInventario() {
+        return inventario;
+    }
     public ArrayList<Cliente> getClientes() {
         return clientes;
     }
